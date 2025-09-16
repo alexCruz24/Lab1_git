@@ -53,5 +53,8 @@ public class Utente {
 		return "idade: " + this.nome;
 	}
 	
-	
+	public float calcIMC (int peso, float altura) {
+		
+		return peso/(altura*altura);
+	}
 }
