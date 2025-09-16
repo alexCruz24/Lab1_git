@@ -15,4 +15,37 @@ public class Utente {
 		this.altura = altura;
 		this.peso = peso;
 	}
+	
+	public String getGenero() {
+		return genero;
+	}
+
+	public int getIdade() {
+		return idade;
+	}
+	
+	public float getAltura() {
+		return altura;
+	}
+	
+	public int getPeso() {
+		return peso;
+	}
+	
+	public String getNome() {
+		return nome;
+	}
+	
+	public void setAltura( float altura) {
+		this.altura = altura;
+	}
+	
+	public void setIdade (int idade) {
+		this.idade = idade;
+	}
+	
+	public void setPesi (int peso) {
+		this.peso = peso;
+	}
+	
 }
