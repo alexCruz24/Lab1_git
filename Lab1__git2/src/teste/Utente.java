@@ -48,4 +48,10 @@ public class Utente {
 		this.peso = peso;
 	}
 	
+	public String toString() {
+		
+		return "idade: " + this.nome;
+	}
+	
+	
 }
